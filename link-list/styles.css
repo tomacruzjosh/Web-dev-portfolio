@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   min-height: 100vh;
   margin: 0;
@@ -16,7 +20,8 @@ body {
   margin-left: auto;
   margin-right: auto;
   padding: 2rem;
-  width: fit-content;
+  width: 90%;
+  max-width: 400px;
 }
 
 .head-button-row {
@@ -41,8 +46,9 @@ body {
 }
 
 .profile-pic {
-  width: 18%;
-  height: 18%;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
   border-radius: 50%;
 }
 
@@ -65,13 +71,10 @@ body {
   align-items: center;
   justify-content: space-around;
   width: 100%;
+  text-decoration: none;
+  color: inherit;
 }
 
 .social-link:hover {
   background: #383838;
-}
-
-.social-link a {
-  text-decoration: none;
-  color: inherit;
 }
